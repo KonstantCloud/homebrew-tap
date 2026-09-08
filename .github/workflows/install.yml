@@ -1,0 +1,23 @@
+name: Homebrew installation
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Install the public formula
+        shell: bash
+        run: |
+          if [ -x /home/linuxbrew/.linuxbrew/bin/brew ]; then
+            export PATH="/home/linuxbrew/.linuxbrew/bin:$PATH"
+          fi
+          brew install KonstantCloud/tap/boombox
+          brew test KonstantCloud/tap/boombox
+          boombox tree --json
