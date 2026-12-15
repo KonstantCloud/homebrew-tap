@@ -1,24 +1,24 @@
 class Boombox < Formula
   desc "Complete Boombox developer kit and private runtime"
   homepage "https://boombox.konstant.cloud"
-  version "0.14.19"
+  version "0.14.20"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/KonstantCloud/boombox/releases/download/v0.14.19/boombox-aarch64-apple-darwin.tar.gz"
-      sha256 "d01e6ad0742c7e398be05e29bdc3c5f3f36f55901bba7a2f10029ea318303416"
+      url "https://github.com/KonstantCloud/boombox/releases/download/v0.14.20/boombox-aarch64-apple-darwin.tar.gz"
+      sha256 "086e954b2d4141e458159d64a5e54c9a963667bdf8725d38fc3b7ef9711fbd08"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/KonstantCloud/boombox/releases/download/v0.14.19/boombox-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4b69e388d76c1c66b4a1187d10d162178489a02e71b8d5326af753817e0480ec"
+      url "https://github.com/KonstantCloud/boombox/releases/download/v0.14.20/boombox-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2c25b3328b7ee15f137b88661441bd4166c3d88ff8f21cfdfb3ae476c9d9688c"
     end
     on_intel do
-      url "https://github.com/KonstantCloud/boombox/releases/download/v0.14.19/boombox-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "87da017a04a0f62f75ab2108167f716d11ee2e08ea7f1ded6ee171da1228e08f"
+      url "https://github.com/KonstantCloud/boombox/releases/download/v0.14.20/boombox-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "125a39f62b433aa69d8dd88a307a3642f961a35dda0b93993b1bf753f5510186"
     end
   end
 
